@@ -25,10 +25,12 @@ layout: default
       {% if prev_num >= 1 %}
         <a href="{{ '/math/' | append: prev_num | relative_url }}">← Previous</a>
       {% else %}
-        <span></span>
+        <a href="{{ '/math/' | append: total | relative_url }}">← Previous</a>
       {% endif %}
       {% if next_num <= total %}
         <a href="{{ '/math/' | append: next_num | relative_url }}">Next →</a>
+      {% else %}
+        <a href="{{ '/math/1' | relative_url }}">Next →</a>
       {% endif %}
     </div>
   </div>
