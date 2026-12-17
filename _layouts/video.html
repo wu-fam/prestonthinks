@@ -15,6 +15,15 @@ layout: default
       </iframe>
     </div>
 
+    {% assign meta = site.data.videos | where: "youtube_id", page.youtube_id | first %}
+    {% if meta.date or meta.summary or meta.problem %}
+    <div class="video-meta">
+      {% if meta.date %}<p class="video-date">{{ meta.date | date: "%B %-d, %Y" }}</p>{% endif %}
+      {% if meta.summary %}<p class="video-summary">{{ meta.summary }}</p>{% endif %}
+      {% if meta.problem %}<p class="video-problem"><strong>Problem:</strong> {{ meta.problem }}</p>{% endif %}
+    </div>
+    {% endif %}
+
     {{ content }}
 
     {% assign num = page.url | split: "/" | last | plus: 0 %}

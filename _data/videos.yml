@@ -1,23 +1,53 @@
+# Episode registry. `title` + `youtube_id` drive the nav, homepage count,
+# and per-episode pages. `date`, `summary`, and `problem` render on the
+# episode page when present (see _layouts/video.html).
+# date: original publish date (YYYY-MM-DD). Episodes 1-4 predate the
+# per-episode pages; fill from YouTube when known.
+
 - title: "Explainer 1"
   youtube_id: iDFbFoeRhmg
+  date:
+  summary:
+  problem:
 
 - title: "Explainer 2"
   youtube_id: vo-jaSXgd6s
+  date:
+  summary:
+  problem:
 
 - title: "Explainer 3"
   youtube_id: VrkWrpiOBvw
+  date:
+  summary:
+  problem:
 
 - title: "Explainer 4"
   youtube_id: bwWT4PW2E-k
+  date:
+  summary:
+  problem:
 
 - title: "Explainer 5"
   youtube_id: nawyFcv955M
+  date: 2026-10-31
+  summary:
+  problem:
 
 - title: "Explainer 6"
   youtube_id: WpaTBZuoHcQ
+  date: 2026-11-08
+  summary:
+  problem:
 
 - title: "Explainer 7"
   youtube_id: ILiM-SWrhW4
+  date: 2026-11-21
+  summary:
+  problem:
 
 - title: "Explainer 8"
   youtube_id: gTX7TI4MEdI
+  date: 2026-12-15
+  summary:
+  problem:
